@@ -1,28 +1,37 @@
-# Swiggy Sales Dashboard 📊
+# Swiggy Sales Dashboard – Excel Project
 
 ## Project Overview
-This project is an Excel-based Swiggy Dashboard created to analyze and visualize Swiggy-related data.
+An interactive Swiggy Sales Dashboard developed using Microsoft Excel to analyze sales performance, customer ratings, food categories, and restaurant performance.
+
+## Dashboard Preview
+
+![Swiggy Dashboard](Swiggy_Dashboard.png)
+
+## Key Performance Indicators (KPIs)
+- Total Sales: 53.01M
+- Average Rating: 4.34
+- Rating Count: 5.59M
+- Dish Count: 197.41K
+- Average Order Value: ₹268.51
+
+## Dashboard Features
+- Monthly Sales Analysis
+- Daily and Weekly Sales Trends
+- Sales by Food Type
+- State-wise Sales Analysis
+- Top 5 Cities by Sales
+- Quarterly Sales, Ratings and Orders
+- Interactive Month, Category and Restaurant Name Filters
 
 ## Tools Used
 - Microsoft Excel
+- Pivot Tables
 - Excel Charts
-- Excel Formulas
+- Slicers
 - Data Visualization
 
-## Project Objectives
-- Analyze Swiggy data.
-- Present information through an interactive dashboard.
-- Make data easier to understand using visualizations.
-- Identify useful business insights.
-
-## Project File
-`Swiggy Dashboard.xlsx`
-
-## Skills Learned
-- Data Analysis
-- Dashboard Creation
-- Data Visualization
-- Microsoft Excel
+## Project Objective
+To analyze Swiggy sales data and present meaningful business insights through an interactive Excel dashboard.
 
 ## Author
 Hemant
